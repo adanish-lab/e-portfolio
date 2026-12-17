@@ -1,0 +1,2090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aniq Danish | Software Development E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body>
+  <!-- Mobile Top Header -->
+  <header class="mobile-bar">
+    <div class="mobile-brand">
+      <img
+        src="assets/photo_2024-09-13_19-52-08.jpg"
+        alt="Aniq Danish"
+        class="mobile-avatar"
+      />
+      <span>Aniq Danish</span>
+    </div>
+    <button
+      id="mobileMenuBtn"
+      type="button"
+      class="icon-btn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="sidebar"
+    >
+      &#9776;
+    </button>
+  </header>
+
+  <div id="sidebarBackdrop" class="backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Left Navigation Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Portfolio navigation">
+      <div class="profile-block">
+        <div class="portrait-ring">
+          <img
+            src="assets/photo_2024-09-13_19-52-08.jpg"
+            alt="Portrait of Aniq Danish Ilman Bin Mazlan"
+            class="portrait"
+          />
+        </div>
+        <h1 class="profile-name">Aniq Danish</h1>
+        <p class="profile-role">3rd-Year Bachelor of Computer Science (Software Development) Student</p>
+        <span class="profile-pill">Universiti Sultan Zainal Abidin (UniSZA)</span>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <nav class="chapter-nav" aria-label="Portfolio chapters">
+        <button type="button" class="nav-item active" data-index="0" aria-current="true">
+          <span class="nav-num">01</span>
+          <span class="nav-label">Background</span>
+        </button>
+        <button type="button" class="nav-item" data-index="1">
+          <span class="nav-num">02</span>
+          <span class="nav-label">Exploration</span>
+        </button>
+        <button type="button" class="nav-item" data-index="2">
+          <span class="nav-num">03</span>
+          <span class="nav-label">Selected Role</span>
+        </button>
+        <button type="button" class="nav-item" data-index="3">
+          <span class="nav-num">04</span>
+          <span class="nav-label">Future Trends</span>
+        </button>
+        <button type="button" class="nav-item" data-index="4">
+          <span class="nav-num">05</span>
+          <span class="nav-label">Skills &amp; Gaps</span>
+        </button>
+        <button type="button" class="nav-item" data-index="5">
+          <span class="nav-num">06</span>
+          <span class="nav-label">Dev Plan</span>
+        </button>
+        <button type="button" class="nav-item" data-index="6">
+          <span class="nav-num">07</span>
+          <span class="nav-label">Reflection</span>
+        </button>
+        <button type="button" class="nav-item" data-index="7">
+          <span class="nav-num">08</span>
+          <span class="nav-label">Evidence</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p id="linkedinStatus" class="linkedin-note">linkedin.com/in/aniq-danish-637ba3456</p>
+        <div class="linkedin-row">
+          <a
+            id="linkedinBtn"
+            href="https://www.linkedin.com/in/aniq-danish-637ba3456"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="action-btn action-mint"
+          >
+            LinkedIn &#8599;
+          </a>
+          <button id="editLinkedInBtn" type="button" class="action-btn action-soft" title="Set LinkedIn URL">
+            Edit
+          </button>
+        </div>
+        <button id="exportPdfBtn" type="button" class="action-btn action-outline full-btn">
+          Export PDF
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Workspace -->
+    <main class="workspace">
+      <!-- Dynamic Chapter Header -->
+      <header class="chapter-header">
+        <p id="chapterEyebrow" class="eyebrow">CHAPTER 01 &bull; PROFILE OVERVIEW</p>
+        <h2 id="chapterTitle">Background &amp; Direction</h2>
+        <p id="chapterSubtitle" class="chapter-subtitle">
+          Academic profile, core interests, technical strengths, and career goals.
+        </p>
+      </header>
+
+      <!-- ============================================================
+           CHAPTER 01: BACKGROUND
+           ============================================================ -->
+      <section
+        class="chapter-panel active"
+        data-panel="0"
+        data-eyebrow="CHAPTER 01 &bull; PROFILE OVERVIEW"
+        data-title="Background &amp; Direction"
+        data-subtitle="Academic profile, core interests, technical strengths, and career goals."
+      >
+        <div class="bento-grid">
+          <article class="bento-card span-8 intro-card">
+            <span class="card-kicker kicker-green">Introduction</span>
+            <h3>Who I Am</h3>
+            <p class="lead-copy">
+              I am <strong>Aniq Danish Ilman Bin Mazlan</strong>,a third-year Bachelor of Computer Science (Software Development) student at Universiti Sultan Zainal Abidin (UniSZA). I like turning real requirements into structured, working software from web portals and desktop systems while still learning to working toward a career in <strong>game development</strong>.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Java</span>
+              <span class="chip">PHP &middot; CodeIgniter 4</span>
+              <span class="chip">Dart &middot; Flutter</span>
+              <span class="chip">Python</span>
+              <span class="chip">SQL</span>
+              <span class="chip">HTML &middot; CSS &middot; JS</span>
+            </div>
+          </article>
+
+          <aside class="bento-card span-4 snapshot-card">
+            <span class="card-kicker kicker-purple">At a Glance</span>
+            <dl class="stat-list">
+              <div>
+                <dt>Program</dt>
+                <dd>CS (Software Dev)</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Malaysia</dd>
+              </div>
+              <div>
+                <dt>Target Path</dt>
+                <dd>Software &amp; Game Dev</dd>
+              </div>
+              <div>
+                <dt>Workflow</dt>
+                <dd>Plan &rarr; Model &rarr; Build</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <article class="bento-card span-4 pillar-purple">
+            <span class="card-kicker kicker-purple">01. Interests</span>
+            <h3>What I Enjoy Building</h3>
+            <p>
+              Full-stack web applications, Flutter mobile interfaces, Java Swing tools and data-driven features.
+            </p>
+          </article>
+
+          <article class="bento-card span-4 pillar-green">
+            <span class="card-kicker kicker-green">02. Strengths</span>
+            <h3>Technical &amp; Soft Skills</h3>
+            <p>
+              ERD/DFD/UML modeling, database normalization, and Linux VM setup paired with iterative drafting, structured documentation, and teamwork.
+            </p>
+          </article>
+
+          <article class="bento-card span-4 pillar-mixed">
+            <span class="card-kicker kicker-purple">03. Direction</span>
+            <h3>Where I Am Headed</h3>
+            <p>
+              Building strong engineering fundamentals as a <strong>Software Developer</strong> first, focused on reliability and clean code as my launchpad into <strong>Game Development</strong>.
+            </p>
+          </article>
+
+          <article class="bento-card span-12 works-card">
+            <div class="works-head">
+              <span class="card-kicker kicker-green">Academic Snapshots</span>
+              <span class="works-count">02 highlights</span>
+            </div>
+            <div class="works-grid">
+              <div class="work-tile">
+                <p class="work-tag">Final Year Project</p>
+                <h4>Apartment Maintenance Portal</h4>
+                <p>Web system for a 300&ndash;house unit in high-rise building connecting homeowners and contractors, and manage online billing.</p>
+              </div>
+              <div class="work-tile">
+                <p class="work-tag">Desktop Prototype</p>
+                <h4>Food Ordering System</h4>
+                <p>Java Swing application featuring user/admin login, database integration, inventory, and order tracking.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proof Vault: Chapter 01 -->
+          <article class="bento-card span-12 evidence-band">
+            <div class="evidence-head">
+              <div class="evidence-title-wrap">
+                <span class="card-kicker kicker-purple">Proof Vault &bull; Section 01</span>
+                <div class="evidence-meta-row">
+                  <h3>Verified Background Evidence</h3>
+                  <span class="evidence-count-pill">2 items</span>
+                </div>
+              </div>
+              <a
+                href="https://www.linkedin.com/in/aniq-danish-637ba3456"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="action-btn action-mint evidence-link-btn js-linkedin-link"
+              >
+                Open LinkedIn &#8599;
+              </a>
+            </div>
+
+            <div class="evidence-grid">
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-portrait"
+                  data-full="assets/photo_2024-09-13_19-52-08.jpg"
+                  data-caption="EV-01 — Student Portrait: Formal profile photo of Aniq Danish Ilman Bin Mazlan."
+                  aria-label="Zoom Student Portrait"
+                >
+                  <span class="ev-badge badge-green">EV-01</span>
+                  <img
+                    src="assets/photo_2024-09-13_19-52-08.jpg"
+                    alt="Formal student portrait of Aniq Danish Ilman Bin Mazlan"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Student Portrait</h4>
+                  <p>Formal identity photo of Aniq Danish Ilman Bin Mazlan used across this e-portfolio.</p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">JPG &bull; Portrait</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-screenshot"
+                  data-full="assets/linkedin-profile.png"
+                  data-caption="EV-02 — LinkedIn Profile & Headline: UniSZA Computer Science student (Software Development & Testing), Ipoh, Perak, Malaysia."
+                  aria-label="Zoom LinkedIn Profile screenshot"
+                >
+                  <span class="ev-badge badge-purple">EV-02</span>
+                  <img
+                    src="assets/linkedin-profile.png"
+                    alt="LinkedIn profile screenshot of Aniq Danish showing UniSZA and Software Development and Testing headline"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>LinkedIn Profile &amp; Headline</h4>
+                  <p>
+                    Shows <strong>UniSZA</strong> Computer Science enrollment, Ipoh, Perak location,
+                    and <strong>Software Development &amp; Testing</strong> focus.
+                  </p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Snapshot</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 02: EXPLORATION
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="1"
+        data-eyebrow="CHAPTER 02 &bull; CAREER LANDSCAPE"
+        data-title="Career Exploration"
+        data-subtitle="Comparing three computing pathways: secure engineering, application security, and gameplay programming."
+      >
+        <div class="bento-grid">
+          <div class="span-12 roles-row">
+            <!-- Pathway 01 -->
+            <article class="bento-card role-card pillar-green">
+              <div class="role-top">
+                <span class="role-track-pill pill-mint">Pathway 01</span>
+              </div>
+              <h3 class="role-title">Secure Software Developer</h3>
+
+              <div class="role-block">
+                <span class="role-label">Day-to-Day Scope:</span>
+                <p>
+                  Build web, mobile, and backend features with safety designed in from the start, sanitizing user inputs, guarding API endpoints and login flows, and resolving code defects early in the sprint.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Core Stack &amp; Methods:</span>
+                <div class="role-chips">
+                  <span class="role-chip">OWASP Practices</span>
+                  <span class="role-chip">Parameterized SQL</span>
+                  <span class="role-chip">Auth &amp; Sessions</span>
+                  <span class="role-chip">HTTPS / TLS</span>
+                  <span class="role-chip">Secure Testing</span>
+                </div>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Work Style:</span>
+                <p>
+                  Thorough debugging habits, readable documentation, and smooth collaboration with QA and deployment teams.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Learning Credentials:</span>
+                <p>
+                  Practical secure-coding courses, OWASP learning modules, or entry-level software security badges.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Typical Employers:</span>
+                <p>
+                  FinTech startups, e-commerce platforms, SaaS vendors, digital health apps, and enterprise IT teams.
+                </p>
+              </div>
+
+              <div class="role-block role-ladder-block">
+                <span class="role-label">Growth Ladder:</span>
+                <div class="ladder-steps">
+                  <span class="ladder-step">Junior Dev</span>
+                  <span class="ladder-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="ladder-step">Secure Software Dev</span>
+                  <span class="ladder-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="ladder-step">Senior / AppSec Lead</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pathway 02 -->
+            <article class="bento-card role-card pillar-purple">
+              <div class="role-top">
+                <span class="role-track-pill pill-purple">Pathway 02</span>
+              </div>
+              <h3 class="role-title">Application Security Engineer</h3>
+
+              <div class="role-block">
+                <span class="role-label">Day-to-Day Scope:</span>
+                <p>
+                  Audit existing applications and libraries for design flaws, inspecting mobile/API trust boundaries, checking authentication logic, and advising engineering squads on practical fixes.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Core Stack &amp; Methods:</span>
+                <div class="role-chips">
+                  <span class="role-chip chip-purple">Threat Modeling</span>
+                  <span class="role-chip chip-purple">SAST / DAST</span>
+                  <span class="role-chip chip-purple">API &amp; Mobile Risks</span>
+                  <span class="role-chip chip-purple">Dependency Checks</span>
+                  <span class="role-chip chip-purple">Access Control</span>
+                </div>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Work Style:</span>
+                <p>
+                  Structured risk thinking, tactful communication during code reviews, and concise technical findings reports.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Learning Credentials:</span>
+                <p>
+                  Hands-on web security labs, foundational AppSec certificates, or recognized entry-level security credentials.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Typical Employers:</span>
+                <p>
+                  Banking groups, cybersecurity consultancies, cloud software providers, and large regulated organizations.
+                </p>
+              </div>
+
+              <div class="role-block role-ladder-block">
+                <span class="role-label">Growth Ladder:</span>
+                <div class="ladder-steps">
+                  <span class="ladder-step step-purple">Security Analyst</span>
+                  <span class="ladder-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="ladder-step step-purple">AppSec Engineer</span>
+                  <span class="ladder-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="ladder-step step-purple">Lead Security Engineer</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pathway 03 -->
+            <article class="bento-card role-card pillar-mixed">
+              <div class="role-top">
+                <span class="role-track-pill pill-mixed">Pathway 03</span>
+              </div>
+              <h3 class="role-title">Gameplay Programmer</h3>
+
+              <div class="role-block">
+                <span class="role-label">Day-to-Day Scope:</span>
+                <p>
+                  Turn game design specs into playable systems, building character controls, combat and AI behavior, interactive UI, and physics hooks inside real-time engines while maintaining smooth frame rates.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Core Stack &amp; Methods:</span>
+                <div class="role-chips">
+                  <span class="role-chip">C++ / C#</span>
+                  <span class="role-chip chip-purple">Unreal / Unity</span>
+                  <span class="role-chip">3D Vector Math</span>
+                  <span class="role-chip chip-purple">State Machines</span>
+                  <span class="role-chip">Profiling &amp; Git</span>
+                </div>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Work Style:</span>
+                <p>
+                  Fast prototyping, openness to playtest feedback, tight coordination with designers and artists, and steady performance tuning.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Learning Credentials:</span>
+                <p>
+                  Unreal or Unity learning tracks, game-jam participation, and a playable portfolio of small demo prototypes.
+                </p>
+              </div>
+
+              <div class="role-block">
+                <span class="role-label">Typical Employers:</span>
+                <p>
+                  Indie and AA/AAA game studios, interactive media agencies, AR/VR or simulation teams, and mobile publishers.
+                </p>
+              </div>
+
+              <div class="role-block role-ladder-block">
+                <span class="role-label">Growth Ladder:</span>
+                <div class="ladder-steps">
+                  <span class="ladder-step">Jr. Gameplay Prog.</span>
+                  <span class="ladder-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="ladder-step step-purple">Gameplay Programmer</span>
+                  <span class="ladder-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="ladder-step">Lead Gameplay Eng.</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Side-by-Side Comparison Matrix -->
+          <article class="bento-card span-12 compare-card">
+            <div class="compare-head">
+              <span class="card-kicker kicker-green">Side-by-Side Snapshot</span>
+              <h3>How These Three Tracks Compare</h3>
+            </div>
+
+            <div class="compare-table-wrap">
+              <table class="compare-table">
+                <colgroup>
+                  <col class="col-criteria" />
+                  <col class="col-track" />
+                  <col class="col-track" />
+                  <col class="col-track" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col">Criteria</th>
+                    <th scope="col">Secure Software Developer</th>
+                    <th scope="col">Application Security Engineer</th>
+                    <th scope="col">Gameplay Programmer</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Core Output</th>
+                    <td>Safe, reliable production features</td>
+                    <td>Audits, risk assessments &amp; remediation guidance</td>
+                    <td>Playable mechanics, AI &amp; responsive controls</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Typical Stack</th>
+                    <td>Java, PHP/Web, SQL, APIs, mobile</td>
+                    <td>Security scanners, threat models, APIs</td>
+                    <td>C++ / C#, Unreal Engine, Unity</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Fit with Current Skills</th>
+                    <td><span class="fit-pill fit-high">Strong Fit</span></td>
+                    <td><span class="fit-pill fit-mid">Growing Fit</span></td>
+                    <td><span class="fit-pill fit-goal">Long-Term Target</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Bridge from UniSZA</th>
+                    <td>FYP web portal, Java Swing &amp; DB design</td>
+                    <td>Software testing &amp; security lab work</td>
+                    <td>OOP foundation + self-built engine demos</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Proof Vault: Chapter 02 -->
+          <article class="bento-card span-12 evidence-band">
+            <div class="evidence-head">
+              <div class="evidence-title-wrap">
+                <span class="card-kicker kicker-purple">Proof Vault &bull; Section 02</span>
+                <div class="evidence-meta-row">
+                  <h3>Career Exploration Evidence</h3>
+                  <span class="evidence-count-pill">1 item</span>
+                </div>
+              </div>
+              <a
+                href="https://www.linkedin.com/jobs/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="action-btn action-mint evidence-link-btn"
+              >
+                Open LinkedIn Jobs &#8599;
+              </a>
+            </div>
+
+            <div class="evidence-grid single-evidence">
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-screenshot is-wide-shot"
+                  data-full="assets/linkedin-jobs.png"
+                  data-caption="EV-03 — LinkedIn Jobs Search: 'Software Development and Game Development' in Greater Kuala Lumpur (99+ results), highlighting Junior Gameplay Programmer at Larian Studios."
+                  aria-label="Zoom LinkedIn Jobs search screenshot"
+                >
+                  <span class="ev-badge badge-green">EV-03</span>
+                  <img
+                    src="assets/linkedin-jobs.png"
+                    alt="LinkedIn Jobs search for Software Development and Game Development in Greater Kuala Lumpur showing Larian Studios, Streamline Media Group, EPF Malaysia, and Instamedia listings"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>LinkedIn Jobs Market Scan &mdash; Greater Kuala Lumpur</h4>
+                  <p>
+                    Live search for <strong>&ldquo;Software Development and Game Development&rdquo;</strong> returned
+                    <strong>99+ results</strong> across Greater Kuala Lumpur. Highlights include roles matching both
+                    software engineering and game development tracks&mdash;plus a LinkedIn qualification gap notice on
+                    <strong>Junior Gameplay Programmer</strong> that informs Section 05.
+                  </p>
+                  <div class="ev-highlights">
+                    <span class="ev-highlight-chip">Larian Studios &bull; Jr. Gameplay Programmer</span>
+                    <span class="ev-highlight-chip">Streamline Media Group &bull; Unreal</span>
+                    <span class="ev-highlight-chip">Larian Studios &bull; Jr. Engine Programmer</span>
+                    <span class="ev-highlight-chip">Instamedia &bull; Unity Developer</span>
+                    <span class="ev-highlight-chip">EPF Malaysia &bull; Fullstack Developer</span>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Job Market Snapshot</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 03: SELECTED ROLE
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="2"
+        data-eyebrow="CHAPTER 03 &bull; CHOSEN TRACK"
+        data-title="Selected Role &amp; Network Security Relevance"
+        data-subtitle="Why Secure Software Developer fits my path and how app code, transactions, and host monitoring work together."
+      >
+        <div class="bento-grid">
+          <article class="bento-card span-8 intro-card">
+            <span class="card-kicker kicker-green">Chosen Direction</span>
+            <h3>Why I Selected Secure Software Developer</h3>
+            <p class="lead-copy">
+              Selecting <strong>Secure Software Developer</strong> keeps me hands-on with building real
+              applications while learning to prevent common vulnerabilities before deployment rather than
+              patching them after an incident. Working on the <strong>CampusBites</strong> web app
+              (account login, ordering, and online QR payment) alongside a multi-VM
+              <strong>Prometheus &amp; Grafana</strong> monitoring lab showed me directly how software
+              logic, network boundaries, and server health depend on each other.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Secure by Design</span>
+              <span class="chip">CampusBites Web App</span>
+              <span class="chip">Prometheus &amp; Grafana</span>
+              <span class="chip">Defense in Depth</span>
+            </div>
+          </article>
+
+          <aside class="bento-card span-4 snapshot-card">
+            <span class="card-kicker kicker-purple">Decision Summary</span>
+            <dl class="stat-list">
+              <div>
+                <dt>Selected Track</dt>
+                <dd>Secure Software Dev</dd>
+              </div>
+              <div>
+                <dt>Degree Alignment</dt>
+                <dd>CS (Software Dev)</dd>
+              </div>
+              <div>
+                <dt>App Evidence</dt>
+                <dd>CampusBites</dd>
+              </div>
+              <div>
+                <dt>Lab Evidence</dt>
+                <dd>Prometheus + Grafana</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <article class="bento-card span-6 pillar-purple">
+            <span class="card-kicker kicker-purple">Academic &amp; Personal Fit</span>
+            <h3>How It Matches My Studies</h3>
+            <div class="ch3-layers">
+              <div class="ch3-layer-row">
+                <span class="ch3-layer-num ch3-num-purple">01</span>
+                <div>
+                  <h4>Build First, Defend Early</h4>
+                  <p>
+                    Blends my interest in creating usable software with disciplined checks around
+                    input validation, authentication, and data handling during development.
+                  </p>
+                </div>
+              </div>
+
+              <div class="ch3-layer-row">
+                <span class="ch3-layer-num ch3-num-purple">02</span>
+                <div>
+                  <h4>Grounded in UniSZA Coursework</h4>
+                  <p>
+                    Connects directly to my web systems (PHP/HTML/JS), database design, software
+                    testing, and Linux VM monitoring lab exercises.
+                  </p>
+                </div>
+              </div>
+
+              <div class="ch3-layer-row">
+                <span class="ch3-layer-num ch3-num-purple">03</span>
+                <div>
+                  <h4>Strong Foundation for Game Dev</h4>
+                  <p>
+                    Reliable code structure, clean state handling, and resource awareness transfer
+                    well into backend services and multiplayer game systems later on.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-6 pillar-green">
+            <span class="card-kicker kicker-green">Network Security Link</span>
+            <h3>Where Code Meets the Network</h3>
+            <div class="ch3-layers">
+              <div class="ch3-layer-row">
+                <span class="ch3-layer-num ch3-num-green">L1</span>
+                <div>
+                  <h4>Credential &amp; Session Boundaries</h4>
+                  <p>
+                    In <strong>CampusBites Login</strong>, usernames and passwords cross the network;
+                    HTTPS/TLS, hashed storage, strict input checks, and session controls help limit
+                    interception, SQL injection, and account takeover.
+                  </p>
+                </div>
+              </div>
+
+              <div class="ch3-layer-row">
+                <span class="ch3-layer-num ch3-num-green">L2</span>
+                <div>
+                  <h4>Order &amp; Payment Integrity</h4>
+                  <p>
+                    In <strong>CampusBites Ordering</strong>, online QR payment confirmation should
+                    be verified server-side rather than trusting the client button click alone,
+                    reducing the risk of spoofed or unpaid orders.
+                  </p>
+                </div>
+              </div>
+
+              <div class="ch3-layer-row">
+                <span class="ch3-layer-num ch3-num-green">L3</span>
+                <div>
+                  <h4>Host Exposure &amp; Availability</h4>
+                  <p>
+                    In <strong>Prometheus &amp; Grafana</strong>, internal metrics endpoints
+                    (<code>:9100</code>, <code>:9090</code>) belong behind firewall segmentation, while
+                    CPU, memory, and disk baselines help spot anomalies or outages early.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-12 ch3-pipeline-card">
+            <div class="works-head">
+              <span class="card-kicker kicker-green">Layered Defense Map</span>
+              <span class="works-count">EV-04 &rarr; EV-07</span>
+            </div>
+            <div class="ch3-pipeline-grid">
+              <div class="ch3-pipe-step ch3-step-mint">
+                <span class="ch3-pipe-tag">Entry Gate &bull; EV-04</span>
+                <h4>CampusBites Login</h4>
+                <p>Protects user sign-in, credentials in transit, and session start.</p>
+              </div>
+              <span class="ch3-pipe-arrow" aria-hidden="true">&rarr;</span>
+              <div class="ch3-pipe-step ch3-step-purple">
+                <span class="ch3-pipe-tag">App &amp; Payment &bull; EV-05</span>
+                <h4>Orders &amp; QR Payment</h4>
+                <p>Guards server-side order state, payment checks, and user input.</p>
+              </div>
+              <span class="ch3-pipe-arrow" aria-hidden="true">&rarr;</span>
+              <div class="ch3-pipe-step ch3-step-mint">
+                <span class="ch3-pipe-tag">Scrape &amp; Ports &bull; EV-06</span>
+                <h4>Prometheus Targets</h4>
+                <p>Monitors host reachability across internal VM endpoints safely.</p>
+              </div>
+              <span class="ch3-pipe-arrow" aria-hidden="true">&rarr;</span>
+              <div class="ch3-pipe-step ch3-step-purple">
+                <span class="ch3-pipe-tag">Health &amp; Anomalies &bull; EV-07</span>
+                <h4>Grafana Baselines</h4>
+                <p>Tracks CPU, RAM, and disk trends to catch instability fast.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proof Vault: Chapter 03 -->
+          <article class="bento-card span-12 evidence-band">
+            <div class="evidence-head">
+              <div class="evidence-title-wrap">
+                <span class="card-kicker kicker-purple">Proof Vault &bull; Section 03</span>
+                <div class="evidence-meta-row">
+                  <h3>Selected Role &amp; Network Security Evidence</h3>
+                  <span class="evidence-count-pill">4 items</span>
+                </div>
+              </div>
+              <span class="compare-note">Click any preview to view full size</span>
+            </div>
+
+            <div class="evidence-grid">
+              <!-- EV-04 -->
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-phone-shot phone-mint"
+                  data-full="assets/campusbites-login.jpeg"
+                  data-caption="EV-04 — CampusBites mobile Login page: authentication gateway handling username and password inputs before granting access."
+                  aria-label="Zoom CampusBites Login screenshot"
+                >
+                  <span class="ev-badge badge-green">EV-04</span>
+                  <img
+                    src="assets/campusbites-login.jpeg"
+                    alt="CampusBites mobile Login page showing username and password fields, Login button, and Register here link"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>CampusBites &mdash; Authentication Gateway</h4>
+                  <p>
+                    Mobile login form accepting username and password credentials with a link to
+                    register an account. Illustrates why secure software developers enforce
+                    encrypted transport (HTTPS/TLS), server-side validation, salted password hashing,
+                    and rate limiting at entry endpoints.
+                  </p>
+                  <div class="ch3-chips">
+                    <span class="ch3-chip ch3-chip-mint">Auth &amp; Sessions</span>
+                    <span class="ch3-chip">Input Validation</span>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">JPEG &bull; Mobile UI</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-05 -->
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-phone-shot phone-purple"
+                  data-full="assets/campusbites-orders.jpeg"
+                  data-caption="EV-05 — CampusBites mobile order screen: customer name, cafe and food selectors, Step 3 Online Payment QR (DuitNow / Maybank / TnG), and I Have Paid & Place Order button."
+                  aria-label="Zoom CampusBites Order and Payment screenshot"
+                >
+                  <span class="ev-badge badge-purple">EV-05</span>
+                  <img
+                    src="assets/campusbites-orders.jpeg"
+                    alt="CampusBites mobile order form with cafe and food dropdowns, DuitNow Maybank TnG online payment QR code, and I Have Paid and Place Order button"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>CampusBites &mdash; Order &amp; QR Payment Flow</h4>
+                  <p>
+                    Mobile ordering flow collecting customer name, cafe/vendor, food item, and an
+                    online QR payment step (<strong>DuitNow / Maybank / TnG</strong>) before tapping
+                    <strong>I Have Paid &amp; Place Order</strong>. Highlights why payment confirmation
+                    should be verified server-side instead of trusting a client button click alone.
+                  </p>
+                  <div class="ch3-chips">
+                    <span class="ch3-chip">Payment Integrity</span>
+                    <span class="ch3-chip ch3-chip-mint">Server-Side Checks</span>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">JPEG &bull; Order Flow</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-06 -->
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-dark-shot"
+                  data-full="assets/prometheus-targets.png"
+                  data-caption="EV-06 — Prometheus Target health: node pool 2/2 up (10.0.2.3:9100, 10.0.2.15:9100) and prometheus pool 1/1 up (localhost:9090)."
+                  aria-label="Zoom Prometheus Target Health screenshot"
+                >
+                  <span class="ev-badge badge-green">EV-06</span>
+                  <img
+                    src="assets/prometheus-targets.png"
+                    alt="Prometheus Target health page showing two node endpoints and localhost prometheus endpoint all UP"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Prometheus &mdash; Multi-VM Target Health</h4>
+                  <p>
+                    Confirms scrape health across two VM nodes (<code>10.0.2.3:9100</code> at 206 ms
+                    and <code>10.0.2.15:9100</code> at 26 ms; <strong>2 / 2 UP</strong>) plus local
+                    Prometheus (<code>localhost:9090</code> at 9 ms; <strong>1 / 1 UP</strong>). Because
+                    these endpoints use internal HTTP, firewall rules and network segmentation help
+                    keep metrics private.
+                  </p>
+                  <div class="ch3-chips">
+                    <span class="ch3-chip ch3-chip-mint">10.0.2.3:9100 &bull; UP</span>
+                    <span class="ch3-chip ch3-chip-mint">10.0.2.15:9100 &bull; UP</span>
+                    <span class="ch3-chip">Port Segmentation</span>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Host Monitoring</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-07 -->
+              <div class="evidence-card">
+                <button
+                  type="button"
+                  class="evidence-thumb is-dark-shot"
+                  data-full="assets/grafana-comparison.png"
+                  data-caption="EV-07 — Grafana dashboard 'Case 1 - OS Resource Comparison' (24-hour window) comparing CPU%, Memory%, and Root Disk% for 10.0.2.15 and 10.0.2.3."
+                  aria-label="Zoom Grafana OS Resource Comparison screenshot"
+                >
+                  <span class="ev-badge badge-purple">EV-07</span>
+                  <img
+                    src="assets/grafana-comparison.png"
+                    alt="Grafana dashboard comparing CPU, Memory, and Root Disk usage percentages for 10.0.2.15:9100 and 10.0.2.3:9100"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Grafana &mdash; OS Resource Comparison</h4>
+                  <p>
+                    Tracks 24-hour CPU, memory, and root disk trends across both VMs:
+                    <code>10.0.2.15</code> averaged higher memory (~22&ndash;24%) and disk
+                    (~45&ndash;49%) than <code>10.0.2.3</code> (~13% memory, ~21% disk), while both
+                    nodes logged CPU spikes near ~56&ndash;61%. Baselines like these help detect
+                    abnormal load or availability issues quickly.
+                  </p>
+                  <div class="ch3-chips">
+                    <span class="ch3-chip">CPU Spikes ~56&ndash;61%</span>
+                    <span class="ch3-chip ch3-chip-mint">RAM &amp; Disk Baselines</span>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Telemetry Dashboard</span>
+                    <span class="ev-status">Attached</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 04: FUTURE TRENDS
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="3"
+        data-eyebrow="CHAPTER 04 &bull; INDUSTRY OUTLOOK"
+        data-title="Future Prospects &amp; Emerging Trends"
+        data-subtitle="Key 2026 shifts shaping secure software engineering, network security, and required developer skills."
+      >
+        <div class="bento-grid">
+          <!-- Trend 01: Post-Quantum Cryptography (PQC) & Crypto-Agility (Gartner 2026) -->
+          <article class="bento-card span-6 pillar-purple ch4-trend-card">
+            <div class="ch4-card-top">
+              <span class="role-track-pill pill-purple">Trend 01 &bull; Live 2026 Shift</span>
+              <span class="ch4-code">PQC-2026</span>
+            </div>
+            <h3>Post-Quantum Cryptography &amp; Crypto-Agility</h3>
+
+            <div class="ch4-section">
+              <span class="ch4-label ch4-label-purple">Impact</span>
+              <p>
+                In its February 2026 top cybersecurity trends release, <strong>Gartner</strong>
+                (Trend 3 of 6) moved postquantum computing into active planning, predicting that
+                quantum advances could make traditional asymmetric cryptography unsafe by
+                <strong>2030</strong>. Encrypted data with long-term sensitivity faces
+                <strong>&ldquo;harvest now, decrypt later&rdquo;</strong> risks, pushing teams to
+                identify, manage, and replace legacy encryption methods early.
+              </p>
+            </div>
+
+            <div class="ch4-stat-strip ch4-strip-purple">
+              <div class="ch4-stat">
+                <span class="ch4-stat-num">By 2030</span>
+                <span class="ch4-stat-lbl">Gartner risk horizon</span>
+              </div>
+              <div class="ch4-stat">
+                <span class="ch4-stat-num">Trend 3 / 6</span>
+                <span class="ch4-stat-lbl">2026 priority ranking</span>
+              </div>
+              <div class="ch4-stat">
+                <span class="ch4-stat-num">HNDL</span>
+                <span class="ch4-stat-lbl">Harvest now, decrypt later</span>
+              </div>
+            </div>
+
+            <div class="ch4-section">
+              <span class="ch4-label ch4-label-purple">Skills to Build</span>
+              <div class="ch4-chips">
+                <span class="ch4-chip ch4-chip-purple">Cryptographic Inventory</span>
+                <span class="ch4-chip ch4-chip-purple">Crypto-Agility Design</span>
+                <span class="ch4-chip ch4-chip-purple">Encryption Replacement</span>
+                <span class="ch4-chip ch4-chip-purple">Library Patching</span>
+                <span class="ch4-chip ch4-chip-purple">Migration Planning</span>
+              </div>
+            </div>
+
+            <div class="ch4-link-note ch4-note-purple">
+              <strong>Career Link:</strong> Directly affects HTTPS/TLS, API signing, and long-term
+              stored user data in modern web and backend software.
+            </div>
+          </article>
+
+          <!-- Trend 02: AI-Assisted Development & Code Verification (Veracode 2026) -->
+          <article class="bento-card span-6 pillar-green ch4-trend-card">
+            <div class="ch4-card-top">
+              <span class="role-track-pill pill-mint">Trend 02 &bull; Verification Focus</span>
+              <span class="ch4-code">AI-DEV</span>
+            </div>
+            <h3>AI-Assisted Development &amp; Code Verification</h3>
+
+            <div class="ch4-section">
+              <span class="ch4-label ch4-label-green">Impact</span>
+              <p>
+                Generative tools help developers draft boilerplate, UI code, and prototypes much
+                faster, yet rapid output can quietly introduce defects if suggestions bypass careful
+                review. In Veracode&rsquo;s 2026 GenAI Code Security Report, raw tested models
+                produced valid syntax nearly 100% of the time while passing security checks only
+                <strong>56%</strong> of the time on average, which leaving roughly
+                <strong>44%</strong> of tasks with known weaknesses like cross-site scripting
+                (XSS) and log injection.
+              </p>
+            </div>
+
+            <div class="ch4-stat-strip">
+              <div class="ch4-stat">
+                <span class="ch4-stat-num">56%</span>
+                <span class="ch4-stat-lbl">Avg. security pass rate</span>
+              </div>
+              <div class="ch4-stat">
+                <span class="ch4-stat-num">~44%</span>
+                <span class="ch4-stat-lbl">Tasks with known flaws</span>
+              </div>
+              <div class="ch4-stat">
+                <span class="ch4-stat-num">15% / 12%</span>
+                <span class="ch4-stat-lbl">XSS / Log Injection pass rate</span>
+              </div>
+            </div>
+
+            <div class="ch4-section">
+              <span class="ch4-label ch4-label-green">Skills to Build</span>
+              <div class="ch4-chips">
+                <span class="ch4-chip ch4-chip-mint">Line-by-Line Code Audits</span>
+                <span class="ch4-chip ch4-chip-mint">Output Encoding</span>
+                <span class="ch4-chip ch4-chip-mint">Safe Logging Habits</span>
+                <span class="ch4-chip ch4-chip-mint">Negative Test Cases</span>
+                <span class="ch4-chip ch4-chip-mint">Threat-Aware Prompting</span>
+              </div>
+            </div>
+
+            <div class="ch4-link-note">
+              <strong>Career Link:</strong> Applies directly to projects like
+              <em>CampusBites</em>&mdash;treating generated code as an unreviewed draft protects
+              sign-in forms, payment checks, and server logs before release.
+            </div>
+          </article>
+
+          <!-- Compact Comparison / Action Readiness Card -->
+          <article class="bento-card span-12 compare-card">
+            <div class="compare-head">
+              <div>
+                <span class="card-kicker kicker-green">2026 Readiness Summary</span>
+                <h3>What These Two Shifts Mean for My Development</h3>
+              </div>
+              <span class="compare-note">Secure Software Developer &bull; Network Security</span>
+            </div>
+
+            <div class="compare-table-wrap">
+              <table class="compare-table">
+                <colgroup>
+                  <col class="col-criteria" />
+                  <col class="col-ch4" />
+                  <col class="col-ch4" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col">Dimension</th>
+                    <th scope="col">Post-Quantum Cryptography &amp; Crypto-Agility</th>
+                    <th scope="col">AI-Assisted Development &amp; Code Verification</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Primary Risk</th>
+                    <td>Encrypted traffic captured now (&ldquo;harvest now, decrypt later&rdquo;) and legacy asymmetric cryptography.</td>
+                    <td>Subtle flaws inside syntactically valid AI drafts, especially missing escaping and unsafe logging.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Why It Matters Now</th>
+                    <td>Gartner predicts current asymmetric encryption could become unsafe by 2030 and urges teams to build migration plans now.</td>
+                    <td>Developers ship generated code faster than manual inspection alone can typically catch security regressions.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Practical Student Step</th>
+                    <td>Avoid hardcoding weak crypto algorithms; track dependencies and keep TLS/crypto layers easy to swap.</td>
+                    <td>Treat AI output as a starting draft&mdash;inspect auth, encoding, and logs, then run negative test cases.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Proof Vault: Chapter 04 (2 Verified Sources: Gartner & Veracode) -->
+          <article class="bento-card span-12 evidence-band">
+            <div class="evidence-head">
+              <div class="evidence-title-wrap">
+                <span class="card-kicker kicker-purple">Proof Vault &bull; Section 04</span>
+                <div class="evidence-meta-row">
+                  <h3>Verified 2026 Reading List &amp; Evidence</h3>
+                  <span class="evidence-count-pill">2 sources</span>
+                </div>
+              </div>
+              <span class="compare-note">Clickable primary sources</span>
+            </div>
+
+            <div class="ch4-sources-grid">
+              <a
+                href="https://www.gartner.com/en/newsroom/press-releases/2026-02-05-gartner-identifies-the-top-cybersecurity-trends-for-2026"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ch4-source-card src-purple"
+              >
+                <div class="ch4-source-top">
+                  <span class="ev-badge-inline badge-purple">EV-08</span>
+                  <span class="ch4-source-date">Feb 5, 2026</span>
+                </div>
+                <h4>Gartner &mdash; Top Cybersecurity Trends for 2026</h4>
+                <p>Flags postquantum cryptography (Trend 3) moving into action plans ahead of a predicted 2030 risk horizon, alongside agentic AI oversight (Trend 1).</p>
+                <span class="ch4-read-link">Read Source &#8599;</span>
+              </a>
+
+              <a
+                href="https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ch4-source-card src-green"
+              >
+                <div class="ch4-source-top">
+                  <span class="ev-badge-inline badge-green">EV-09</span>
+                  <span class="ch4-source-date">Jul 28, 2026</span>
+                </div>
+                <h4>Veracode &mdash; 2026 GenAI Code Security Report</h4>
+                <p>Data on the 56% security pass rate, ~44% flaw rate, and XSS / log-injection gaps in raw AI-generated code.</p>
+                <span class="ch4-read-link">Read Source &#8599;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 05: SKILLS & GAPS
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="4"
+        data-eyebrow="CHAPTER 05 &bull; SELF-ASSESSMENT"
+        data-title="Transferable Skills &amp; Competency Gaps"
+        data-subtitle="Honest self-assessment against Secure Software Developer needs."
+      >
+        <div class="bento-grid">
+          <article class="bento-card span-12 compare-card">
+            <div class="compare-head">
+              <div>
+                <span class="card-kicker kicker-purple">Skills Timetable</span>
+                <h3>Current Readiness vs. Target Competencies</h3>
+              </div>
+              <div class="ch5-badges" aria-label="Gap summary">
+                <span class="ch5-meta-pill ch5-meta-mint">3 Moderate</span>
+                <span class="ch5-meta-pill ch5-meta-purple">1 Significant</span>
+              </div>
+            </div>
+
+            <div class="compare-table-wrap">
+              <table class="compare-table ch5-table">
+                <colgroup>
+                  <col class="col-ch5-req" />
+                  <col class="col-ch5-level" />
+                  <col class="col-ch5-gap" />
+                  <col class="col-ch5-action" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col">Requirement</th>
+                    <th scope="col">Current Level</th>
+                    <th scope="col">Gap</th>
+                    <th scope="col">Action Needed</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">App &amp; Mobile Development</th>
+                    <td>
+                      <strong>Intermediate</strong>
+                      <span class="ch5-level-note">Web/mobile UI, auth flow &amp; CRUD</span>
+                    </td>
+                    <td><span class="ch5-gap-pill ch5-gap-moderate">Moderate</span></td>
+                    <td>Strengthen input validation, abuse prevention &amp; access checks</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Security Testing &amp; Threat Modeling</th>
+                    <td>
+                      <strong>Basic</strong>
+                      <span class="ch5-level-note">General QA/testing mindset</span>
+                    </td>
+                    <td><span class="ch5-gap-pill ch5-gap-significant">Significant</span></td>
+                    <td>Build auth/API abuse test cases &amp; basic threat models</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">AI Tools, Prompting &amp; Responsible AI</th>
+                    <td>
+                      <strong>Foundational</strong>
+                      <span class="ch5-level-note">Google AI Essentials (5 courses) &amp; Prompting Essentials (4 courses)</span>
+                    </td>
+                    <td><span class="ch5-gap-pill ch5-gap-moderate">Moderate</span></td>
+                    <td>Apply responsible AI &amp; structured prompting to secure code review, verification &amp; testing</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">VM &amp; Metrics Monitoring</th>
+                    <td>
+                      <strong>Basic&ndash;Intermediate</strong>
+                      <span class="ch5-level-note">Prometheus &amp; Grafana setup</span>
+                    </td>
+                    <td><span class="ch5-gap-pill ch5-gap-moderate">Moderate</span></td>
+                    <td>Tie monitoring to port/firewall hardening &amp; security alerts</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Proof Vault: Chapter 05 (Google / Coursera Certificate Images) -->
+          <article class="bento-card span-12 evidence-band">
+            <div class="evidence-head">
+              <div class="evidence-title-wrap">
+                <span class="card-kicker kicker-purple">Proof Vault &bull; Section 05</span>
+                <div class="evidence-meta-row">
+                  <h3>Verified AI &amp; Prompting Credentials</h3>
+                  <span class="evidence-count-pill">2 certificates</span>
+                </div>
+              </div>
+              <span class="compare-note">Click any certificate to expand &bull; Issued via Coursera</span>
+            </div>
+
+            <div class="ch5-cert-grid">
+              <!-- EV-10: Google AI Essentials -->
+              <div class="ch5-cert-card cert-green">
+                <div class="ch5-cert-top">
+                  <span class="ev-badge-inline badge-green">EV-10</span>
+                  <span class="ch5-cert-date">Dec 17, 2026</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="evidence-thumb ch5-cert-thumb"
+                  data-full="assets/google-ai-essentials.png"
+                  data-caption="EV-10 — Google AI Essentials Specialization (Coursera, Dec 17, 2026) awarded to Aniq Danish Ilman Bin Mazlan. ID: 98C2L3XTTZJV"
+                  aria-label="Zoom Google AI Essentials certificate"
+                >
+                  <img
+                    src="assets/google-ai-essentials.png"
+                    alt="Google AI Essentials Specialization certificate awarded to Aniq Danish Ilman Bin Mazlan on Dec 17, 2026"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+
+                <div class="ch5-cert-heading">
+                  <span class="ch5-cert-issuer">Google &bull; Coursera Specialization (5 Courses)</span>
+                  <h4>Google AI Essentials</h4>
+                  <p class="ch5-cert-recipient">Awarded to <strong>Aniq Danish Ilman Bin Mazlan</strong></p>
+                </div>
+
+                <p class="ch5-cert-desc">
+                  Five-course hands-on program building competence in using AI tools responsibly
+                  and improving workflow productivity.
+                </p>
+
+                <ul class="ch5-course-list">
+                  <li>Introduction to AI</li>
+                  <li>Maximize Productivity With AI Tools</li>
+                  <li>Discover the Art of Prompting</li>
+                  <li>Use AI Responsibly</li>
+                  <li>Stay Ahead of the AI Curve</li>
+                </ul>
+
+                <div class="ch5-cert-actions">
+                  <a
+                    href="assets/google-ai-essentials.png"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-btn action-mint"
+                  >
+                    Open Image &#8599;
+                  </a>
+                  <a
+                    href="https://coursera.org/verify/specialization/98C2L3XTTZJV"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-btn action-outline"
+                  >
+                    Verify Credential &#8599;
+                  </a>
+                </div>
+
+                <div class="evidence-foot">
+                  <span class="ev-tag">PNG &bull; ID: 98C2L3XTTZJV</span>
+                  <span class="ev-status">Verified</span>
+                </div>
+              </div>
+
+              <!-- EV-11: Google Prompting Essentials -->
+              <div class="ch5-cert-card cert-purple">
+                <div class="ch5-cert-top">
+                  <span class="ev-badge-inline badge-purple">EV-11</span>
+                  <span class="ch5-cert-date">Nov 12, 2026</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="evidence-thumb ch5-cert-thumb"
+                  data-full="assets/google-prompting-essentials.png"
+                  data-caption="EV-11 — Google Prompting Essentials Specialization (Coursera, Nov 12, 2026) awarded to Aniq Danish Ilman Bin Mazlan. ID: TNJNJCHP1LST"
+                  aria-label="Zoom Google Prompting Essentials certificate"
+                >
+                  <img
+                    src="assets/google-prompting-essentials.png"
+                    alt="Google Prompting Essentials Specialization certificate awarded to Aniq Danish Ilman Bin Mazlan on Nov 12, 2026"
+                  />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+
+                <div class="ch5-cert-heading">
+                  <span class="ch5-cert-issuer">Google &bull; Coursera Specialization (4 Courses)</span>
+                  <h4>Google Prompting Essentials</h4>
+                  <p class="ch5-cert-recipient">Awarded to <strong>Aniq Danish Ilman Bin Mazlan</strong></p>
+                </div>
+
+                <p class="ch5-cert-desc">
+                  Four-course hands-on program covering effective prompt design and advanced
+                  techniques for complex tasks, data analysis, and summarization.
+                </p>
+
+                <ul class="ch5-course-list">
+                  <li>Start Writing Prompts like a Pro</li>
+                  <li>Design Prompts for Everyday Work Tasks</li>
+                  <li>Speed Up Data Analysis and Presentation Building</li>
+                  <li>Use AI as a Creative or Expert Partner</li>
+                </ul>
+
+                <div class="ch5-cert-actions">
+                  <a
+                    href="assets/google-prompting-essentials.png"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-btn action-soft"
+                  >
+                    Open Image &#8599;
+                  </a>
+                  <a
+                    href="https://coursera.org/verify/specialization/TNJNJCHP1LST"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-btn action-outline"
+                  >
+                    Verify Credential &#8599;
+                  </a>
+                </div>
+
+                <div class="evidence-foot">
+                  <span class="ev-tag">PNG &bull; ID: TNJNJCHP1LST</span>
+                  <span class="ev-status">Verified</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 06: DEV PLAN
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="5"
+        data-eyebrow="CHAPTER 06 &bull; ACTION ROADMAP"
+        data-title="Personal Career Development Plan"
+        data-subtitle="Estimated milestones connecting my current coursework to Secure Software Developer readiness and Game Development foundations."
+      >
+        <div class="bento-grid">
+          <article class="bento-card span-12 compare-card">
+            <div class="compare-head">
+              <div>
+                <span class="card-kicker kicker-green">Milestone Roadmap</span>
+                <h3>Action Plan &amp; Target Evidence</h3>
+              </div>
+              <div class="ch5-badges" aria-label="Plan summary">
+                <span class="ch5-meta-pill ch5-meta-mint">3 Milestones</span>
+                <span class="ch5-meta-pill ch5-meta-purple">Estimated Timelines</span>
+              </div>
+            </div>
+
+            <div class="compare-table-wrap">
+              <table class="compare-table ch6-table">
+                <colgroup>
+                  <col class="col-ch6-goal" />
+                  <col class="col-ch6-action" />
+                  <col class="col-ch6-evidence" />
+                  <col class="col-ch6-time" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col">Goal</th>
+                    <th scope="col">Action Step</th>
+                    <th scope="col">Target Evidence</th>
+                    <th scope="col">Timeline</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">
+                      Security Testing &amp; AI-Verified Reviews
+                      <span class="ch6-goal-tag">Ch 04 &amp; 05 &bull; Testing Gap</span>
+                    </th>
+                    <td>
+                      Apply prompting workflows from <strong>Google AI &amp; Prompting Essentials</strong>
+                      to draft negative test cases (invalid inputs, unauthorized access, XSS, and
+                      log injection checks), then manually verify every fix alongside a simple
+                      threat model for <strong>CampusBites</strong>.
+                    </td>
+                    <td>Auth/API test-case sheet, basic threat model diagram, and bug/fix screenshots</td>
+                    <td><span class="ch6-time-pill ch6-time-mint">2&ndash;3 months</span></td>
+                  </tr>
+
+                  <tr>
+                    <th scope="row">
+                      Game Development Essentials
+                      <span class="ch6-goal-tag ch6-tag-purple">Ch 02 &bull; Career Goal</span>
+                    </th>
+                    <td>
+                      Learn core game development fundamentals game loops, 2D/3D vector math,
+                      input handling, state machines, and basic physics using
+                      Unity  or Unreal Engine to match
+                      local studio requirements, then build one small playable prototype.
+                    </td>
+                    <td>Playable mini-game demo, GitHub repository, and short gameplay/code walkthrough</td>
+                    <td><span class="ch6-time-pill ch6-time-purple">3&ndash;4 months</span></td>
+                  </tr>
+
+                  <tr>
+                    <th scope="row">
+                      Portfolio &amp; Internship Readiness
+                      <span class="ch6-goal-tag">Career Prep &bull; UniSZA</span>
+                    </th>
+                    <td>
+                      Clean up GitHub READMEs for FYP, CampusBites, and the game prototype; keep
+                      LinkedIn skills and both Google certificates updated; and refine this
+                      e-portfolio into a clear walkthrough before internship applications.
+                    </td>
+                    <td>Updated LinkedIn &amp; GitHub profile, README previews, and finalized e-portfolio</td>
+                    <td><span class="ch6-time-pill ch6-time-mixed">Next semester</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 07: REFLECTION
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="6"
+        data-eyebrow="CHAPTER 07 &bull; GROWTH STORY"
+        data-title="Learning Reflection"
+        data-subtitle="What changed in my perspective, my biggest gap, and my first step forward."
+      >
+        <div class="bento-grid">
+          <article class="bento-card span-6 pillar-green">
+            <span class="card-kicker kicker-green">01 &bull; Reflection</span>
+            <h3>What Changed In My Perspective</h3>
+            <p class="lead-copy">
+              I now see how important it is to understand each line of codes in programming since
+              even a little error can affect the entire project. I also see understood that no
+              matter how long a system is secured, if it's not patch regularly it is bound to be
+              attacked by a malware.
+            </p>
+          </article>
+
+          <article class="bento-card span-6 pillar-purple">
+            <span class="card-kicker kicker-purple">02 &bull; Next Focus</span>
+            <h3>Biggest Gap &amp; First Step</h3>
+            <p class="lead-copy">
+              My main gap is my programming skills and the first step is to strengthen my basics
+              as much as I can.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CHAPTER 08: EVIDENCE GALLERY
+           ============================================================ -->
+      <section
+        class="chapter-panel"
+        data-panel="7"
+        data-eyebrow="CHAPTER 08 &bull; ARTIFACTS"
+        data-title="Evidence Gallery"
+        data-subtitle="All 11 collected portfolio artifacts in one index&mdash;filter by category, zoom previews, or jump straight to each chapter."
+      >
+        <div class="bento-grid">
+          <!-- Summary & Filter Bar -->
+          <article class="bento-card span-12 ch8-toolbar-card">
+            <div class="ch8-summary-row">
+              <div>
+                <span class="card-kicker kicker-green">Master Archive</span>
+                <h3>Portfolio Proof Index</h3>
+              </div>
+              <div class="ch8-stats">
+                <span class="ch8-stat-pill pill-mint">11 Verified Items</span>
+                <span class="ch8-stat-pill pill-purple">9 Image Previews</span>
+                <span class="ch8-stat-pill pill-mixed">2 External Sources</span>
+              </div>
+            </div>
+
+            <div class="ch8-filter-bar" role="tablist" aria-label="Filter evidence by category">
+              <button type="button" class="ch8-filter-btn active" data-filter="all" aria-selected="true">All (11)</button>
+              <button type="button" class="ch8-filter-btn" data-filter="profile" aria-selected="false">Profile &amp; Market (3)</button>
+              <button type="button" class="ch8-filter-btn" data-filter="apps" aria-selected="false">Apps &amp; Labs (4)</button>
+              <button type="button" class="ch8-filter-btn" data-filter="trends" aria-selected="false">Trends &amp; Sources (2)</button>
+              <button type="button" class="ch8-filter-btn" data-filter="certs" aria-selected="false">Certificates (2)</button>
+              <span id="ch8CountLabel" class="ch8-count-note">Showing 11 of 11</span>
+            </div>
+          </article>
+
+          <!-- Unified Evidence Grid -->
+          <article class="bento-card span-12 evidence-band">
+            <div class="evidence-head">
+              <div class="evidence-title-wrap">
+                <span class="card-kicker kicker-purple">Proof Vault &bull; All Sections</span>
+                <h3>EV-01 through EV-11 Showcase</h3>
+              </div>
+              <span class="compare-note">Click any screenshot to zoom full size</span>
+            </div>
+
+            <div class="ch8-grid">
+              <!-- EV-01 -->
+              <div class="evidence-card ch8-card" data-category="profile">
+                <button
+                  type="button"
+                  class="evidence-thumb is-portrait ch8-thumb"
+                  data-full="assets/photo_2024-09-13_19-52-08.jpg"
+                  data-caption="EV-01 — Student Portrait: Formal profile photo of Aniq Danish Ilman Bin Mazlan."
+                  aria-label="Zoom EV-01 Student Portrait"
+                >
+                  <span class="ev-badge badge-green">EV-01</span>
+                  <img src="assets/photo_2024-09-13_19-52-08.jpg" alt="Student portrait of Aniq Danish Ilman Bin Mazlan" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Student Portrait</h4>
+                  <p>Formal identity photo used across the portfolio sidebar and introduction.</p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">JPG &bull; Profile</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="0">Ch 01 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-02 -->
+              <div class="evidence-card ch8-card" data-category="profile">
+                <button
+                  type="button"
+                  class="evidence-thumb is-screenshot ch8-thumb"
+                  data-full="assets/linkedin-profile.png"
+                  data-caption="EV-02 — LinkedIn Profile & Headline: UniSZA CS student (Software Development & Testing)."
+                  aria-label="Zoom EV-02 LinkedIn Profile"
+                >
+                  <span class="ev-badge badge-purple">EV-02</span>
+                  <img src="assets/linkedin-profile.png" alt="LinkedIn profile screenshot of Aniq Danish" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>LinkedIn Profile &amp; Headline</h4>
+                  <p>Confirms UniSZA CS enrollment, Perak location, and development focus.</p>
+                  <div class="ch8-card-links">
+                    <a href="https://www.linkedin.com/in/aniq-danish-637ba3456" target="_blank" rel="noopener noreferrer" class="ch8-ext-link js-linkedin-link">Open Profile &#8599;</a>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Snapshot</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="0">Ch 01 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-03 -->
+              <div class="evidence-card ch8-card" data-category="profile">
+                <button
+                  type="button"
+                  class="evidence-thumb is-screenshot ch8-thumb"
+                  data-full="assets/linkedin-jobs.png"
+                  data-caption="EV-03 — LinkedIn Jobs Market Scan (Greater Kuala Lumpur): 99+ Software & Game Development listings."
+                  aria-label="Zoom EV-03 LinkedIn Jobs Scan"
+                >
+                  <span class="ev-badge badge-green">EV-03</span>
+                  <img src="assets/linkedin-jobs.png" alt="LinkedIn Jobs search screenshot in Greater Kuala Lumpur" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>LinkedIn Jobs Market Scan</h4>
+                  <p>99+ results across Greater KL, including studio and full-stack roles.</p>
+                  <div class="ch8-card-links">
+                    <a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer" class="ch8-ext-link">Open Jobs &#8599;</a>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Market Scan</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="1">Ch 02 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-04 -->
+              <div class="evidence-card ch8-card" data-category="apps">
+                <button
+                  type="button"
+                  class="evidence-thumb is-phone-shot phone-mint ch8-thumb"
+                  data-full="assets/campusbites-login.jpeg"
+                  data-caption="EV-04 — CampusBites mobile Login page: username/password authentication entry point."
+                  aria-label="Zoom EV-04 CampusBites Login"
+                >
+                  <span class="ev-badge badge-green">EV-04</span>
+                  <img src="assets/campusbites-login.jpeg" alt="CampusBites mobile login screen" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>CampusBites &mdash; Login UI</h4>
+                  <p>Entry gate illustrating credential protection, TLS, and input validation.</p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">JPEG &bull; Mobile UI</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="2">Ch 03 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-05 -->
+              <div class="evidence-card ch8-card" data-category="apps">
+                <button
+                  type="button"
+                  class="evidence-thumb is-phone-shot phone-purple ch8-thumb"
+                  data-full="assets/campusbites-orders.jpeg"
+                  data-caption="EV-05 — CampusBites mobile order & DuitNow/Maybank/TnG QR payment flow."
+                  aria-label="Zoom EV-05 CampusBites Order Flow"
+                >
+                  <span class="ev-badge badge-purple">EV-05</span>
+                  <img src="assets/campusbites-orders.jpeg" alt="CampusBites mobile order and QR payment screen" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>CampusBites &mdash; Order &amp; QR</h4>
+                  <p>Multi-step ordering highlighting server-verified payment integrity.</p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">JPEG &bull; Order Flow</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="2">Ch 03 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-06 -->
+              <div class="evidence-card ch8-card" data-category="apps">
+                <button
+                  type="button"
+                  class="evidence-thumb is-dark-shot ch8-thumb"
+                  data-full="assets/prometheus-targets.png"
+                  data-caption="EV-06 — Prometheus Target health: node 2/2 up (10.0.2.3:9100, 10.0.2.15:9100) and prometheus 1/1 up."
+                  aria-label="Zoom EV-06 Prometheus Target Health"
+                >
+                  <span class="ev-badge badge-green">EV-06</span>
+                  <img src="assets/prometheus-targets.png" alt="Prometheus targets health screenshot" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Prometheus &mdash; Target Health</h4>
+                  <p>Shows both VM node endpoints and local Prometheus reporting UP.</p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Monitoring</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="2">Ch 03 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-07 -->
+              <div class="evidence-card ch8-card" data-category="apps">
+                <button
+                  type="button"
+                  class="evidence-thumb is-dark-shot ch8-thumb"
+                  data-full="assets/grafana-comparison.png"
+                  data-caption="EV-07 — Grafana OS Resource Comparison dashboard (24-hour CPU, Memory, Root Disk)."
+                  aria-label="Zoom EV-07 Grafana OS Resource Comparison"
+                >
+                  <span class="ev-badge badge-purple">EV-07</span>
+                  <img src="assets/grafana-comparison.png" alt="Grafana OS resource comparison dashboard" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Grafana &mdash; OS Comparison</h4>
+                  <p>24-hour CPU, RAM, and root disk baselines across both Linux VMs.</p>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">PNG &bull; Telemetry</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="2">Ch 03 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-08 (External Source) -->
+              <div class="evidence-card ch8-card" data-category="trends">
+                <a
+                  href="https://www.gartner.com/en/newsroom/press-releases/2026-02-05-gartner-identifies-the-top-cybersecurity-trends-for-2026"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="ch8-link-preview preview-purple"
+                >
+                  <span class="ev-badge badge-purple">EV-08</span>
+                  <span class="ch8-preview-label">External Source &bull; Feb 5, 2026</span>
+                  <strong class="ch8-preview-title">Gartner</strong>
+                  <span class="ch8-preview-sub">Top Cybersecurity Trends 2026</span>
+                </a>
+                <div class="evidence-body">
+                  <h4>Gartner &mdash; Post-Quantum Trend</h4>
+                  <p>Press release covering post-quantum risk ahead of 2030 and AI oversight.</p>
+                  <div class="ch8-card-links">
+                    <a href="https://www.gartner.com/en/newsroom/press-releases/2026-02-05-gartner-identifies-the-top-cybersecurity-trends-for-2026" target="_blank" rel="noopener noreferrer" class="ch8-ext-link">Read Article &#8599;</a>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">URL &bull; Industry Report</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="3">Ch 04 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-09 (External Source) -->
+              <div class="evidence-card ch8-card" data-category="trends">
+                <a
+                  href="https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="ch8-link-preview preview-mint"
+                >
+                  <span class="ev-badge badge-green">EV-09</span>
+                  <span class="ch8-preview-label">External Source &bull; Jul 28, 2026</span>
+                  <strong class="ch8-preview-title">Veracode</strong>
+                  <span class="ch8-preview-sub">2026 GenAI Code Security Report</span>
+                </a>
+                <div class="evidence-body">
+                  <h4>Veracode &mdash; GenAI Code Security</h4>
+                  <p>Findings on the 56% security pass rate and XSS / log-injection flaws.</p>
+                  <div class="ch8-card-links">
+                    <a href="https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk/" target="_blank" rel="noopener noreferrer" class="ch8-ext-link">Read Article &#8599;</a>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">URL &bull; Research Blog</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="3">Ch 04 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-10 -->
+              <div class="evidence-card ch8-card" data-category="certs">
+                <button
+                  type="button"
+                  class="evidence-thumb ch8-thumb ch8-cert-bg-mint"
+                  data-full="assets/google-ai-essentials.png"
+                  data-caption="EV-10 — Google AI Essentials Specialization (Dec 17, 2026). ID: 98C2L3XTTZJV"
+                  aria-label="Zoom EV-10 Google AI Essentials certificate"
+                >
+                  <span class="ev-badge badge-green">EV-10</span>
+                  <img src="assets/google-ai-essentials.png" alt="Google AI Essentials certificate" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Google AI Essentials</h4>
+                  <p>5-course Coursera Specialization completed Dec 17, 2026.</p>
+                  <div class="ch8-card-links">
+                    <a href="https://coursera.org/verify/specialization/98C2L3XTTZJV" target="_blank" rel="noopener noreferrer" class="ch8-ext-link">Verify Credential &#8599;</a>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">ID: 98C2L3XTTZJV</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="4">Ch 05 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EV-11 -->
+              <div class="evidence-card ch8-card" data-category="certs">
+                <button
+                  type="button"
+                  class="evidence-thumb ch8-thumb ch8-cert-bg-purple"
+                  data-full="assets/google-prompting-essentials.png"
+                  data-caption="EV-11 — Google Prompting Essentials Specialization (Nov 12, 2026). ID: TNJNJCHP1LST"
+                  aria-label="Zoom EV-11 Google Prompting Essentials certificate"
+                >
+                  <span class="ev-badge badge-purple">EV-11</span>
+                  <img src="assets/google-prompting-essentials.png" alt="Google Prompting Essentials certificate" />
+                  <span class="ev-zoom">Expand &#8599;</span>
+                </button>
+                <div class="evidence-body">
+                  <h4>Google Prompting Essentials</h4>
+                  <p>4-course Coursera Specialization completed Nov 12, 2026.</p>
+                  <div class="ch8-card-links">
+                    <a href="https://coursera.org/verify/specialization/TNJNJCHP1LST" target="_blank" rel="noopener noreferrer" class="ch8-ext-link">Verify Credential &#8599;</a>
+                  </div>
+                  <div class="evidence-foot">
+                    <span class="ev-tag">ID: TNJNJCHP1LST</span>
+                    <button type="button" class="ch8-jump-btn" data-jump="4">Ch 05 &rarr;</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bottom Navigation Dock -->
+      <footer class="dock">
+        <button id="prevBtn" type="button" class="dock-btn">&larr; Previous</button>
+
+        <div class="progress-wrap" aria-live="polite">
+          <div class="progress-track" aria-hidden="true">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <span id="progressLabel" class="progress-label">01 / 08</span>
+        </div>
+
+        <button id="nextBtn" type="button" class="dock-btn dock-btn-primary">Next &rarr;</button>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Full-Size Evidence Lightbox -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-head">
+        <p id="lightboxCaption" class="lightbox-caption">Evidence Preview</p>
+        <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" class="lightbox-img" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const navItems = Array.from(document.querySelectorAll(".nav-item"));
+    const panels = Array.from(document.querySelectorAll(".chapter-panel"));
+    const chapterEyebrow = document.getElementById("chapterEyebrow");
+    const chapterTitle = document.getElementById("chapterTitle");
+    const chapterSubtitle = document.getElementById("chapterSubtitle");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const progressFill = document.getElementById("progressFill");
+    const progressLabel = document.getElementById("progressLabel");
+
+    const sidebar = document.getElementById("sidebar");
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const sidebarBackdrop = document.getElementById("sidebarBackdrop");
+
+    const lightboxModal = document.getElementById("lightboxModal");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxCloseBtn = document.getElementById("lightboxCloseBtn");
+    let lastFocusedThumb = null;
+
+    let currentIndex = 0;
+
+    function formatNum(num) {
+      return String(num).padStart(2, "0");
+    }
+
+    function closeMobileMenu() {
+      sidebar.classList.remove("open");
+      sidebarBackdrop.classList.remove("show");
+      mobileMenuBtn.setAttribute("aria-expanded", "false");
+    }
+
+    function showChapter(index, shouldScroll = true) {
+      if (index < 0 || index >= panels.length) return;
+      currentIndex = index;
+
+      navItems.forEach((btn, i) => {
+        const isActive = i === index;
+        btn.classList.toggle("active", isActive);
+        if (isActive) btn.setAttribute("aria-current", "true");
+        else btn.removeAttribute("aria-current");
+      });
+
+      panels.forEach((panel, i) => {
+        panel.classList.toggle("active", i === index);
+      });
+
+      const activePanel = panels[index];
+      chapterEyebrow.textContent = activePanel.dataset.eyebrow;
+      chapterTitle.textContent = activePanel.dataset.title;
+      chapterSubtitle.textContent = activePanel.dataset.subtitle;
+
+      prevBtn.disabled = index === 0;
+      nextBtn.disabled = index === panels.length - 1;
+
+      const pct = ((index + 1) / panels.length) * 100;
+      progressFill.style.width = `${pct}%`;
+      progressLabel.textContent = `${formatNum(index + 1)} / ${formatNum(panels.length)}`;
+
+      closeMobileMenu();
+      if (shouldScroll) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+
+    navItems.forEach((btn, index) => {
+      btn.addEventListener("click", () => showChapter(index));
+    });
+
+    prevBtn.addEventListener("click", () => showChapter(currentIndex - 1));
+    nextBtn.addEventListener("click", () => showChapter(currentIndex + 1));
+
+    function openLightbox(trigger) {
+      lastFocusedThumb = trigger;
+      lightboxImg.src = trigger.dataset.full;
+      lightboxImg.alt = trigger.dataset.caption || "Evidence preview";
+      lightboxCaption.textContent = trigger.dataset.caption || "Evidence preview";
+      lightboxModal.hidden = false;
+      lightboxCloseBtn.focus();
+    }
+
+    function closeLightbox() {
+      lightboxModal.hidden = true;
+      lightboxImg.src = "";
+      if (lastFocusedThumb) lastFocusedThumb.focus();
+    }
+
+    document.querySelectorAll(".evidence-thumb[data-full]").forEach((btn) => {
+      btn.addEventListener("click", () => openLightbox(btn));
+    });
+
+    lightboxCloseBtn.addEventListener("click", closeLightbox);
+    lightboxModal.addEventListener("click", (event) => {
+      if (event.target === lightboxModal) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.target.matches("input, textarea")) return;
+      if (event.key === "Escape") {
+        if (!lightboxModal.hidden) closeLightbox();
+        else closeMobileMenu();
+        return;
+      }
+      if (!lightboxModal.hidden) return;
+      if (event.key === "ArrowLeft") showChapter(currentIndex - 1);
+      if (event.key === "ArrowRight") showChapter(currentIndex + 1);
+    });
+
+    mobileMenuBtn.addEventListener("click", () => {
+      const opening = !sidebar.classList.contains("open");
+      sidebar.classList.toggle("open", opening);
+      sidebarBackdrop.classList.toggle("show", opening);
+      mobileMenuBtn.setAttribute("aria-expanded", String(opening));
+    });
+
+    sidebarBackdrop.addEventListener("click", closeMobileMenu);
+
+    // Chapter 08: Category Filters & Jump-to-Chapter Buttons
+    const ch8FilterBtns = Array.from(document.querySelectorAll(".ch8-filter-btn"));
+    const ch8Cards = Array.from(document.querySelectorAll(".ch8-card"));
+    const ch8CountLabel = document.getElementById("ch8CountLabel");
+
+    function filterGallery(category) {
+      let visible = 0;
+      ch8Cards.forEach((card) => {
+        const match = category === "all" || card.dataset.category === category;
+        card.classList.toggle("is-filtered-out", !match);
+        if (match) visible += 1;
+      });
+
+      if (ch8CountLabel) {
+        ch8CountLabel.textContent = `Showing ${visible} of ${ch8Cards.length}`;
+      }
+
+      ch8FilterBtns.forEach((btn) => {
+        const active = btn.dataset.filter === category;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-selected", String(active));
+      });
+    }
+
+    ch8FilterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => filterGallery(btn.dataset.filter));
+    });
+
+    document.querySelectorAll(".ch8-jump-btn[data-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = Number(btn.dataset.jump);
+        if (!Number.isNaN(target)) showChapter(target);
+      });
+    });
+
+    // LinkedIn Link Manager
+    const linkedinBtn = document.getElementById("linkedinBtn");
+    const editLinkedInBtn = document.getElementById("editLinkedInBtn");
+    const linkedinStatus = document.getElementById("linkedinStatus");
+    const exportPdfBtn = document.getElementById("exportPdfBtn");
+    const evidenceLinkedInLinks = document.querySelectorAll(".js-linkedin-link");
+
+    const STORAGE_KEY = "aniq_portfolio_linkedin";
+    const DEFAULT_LINKEDIN = "https://www.linkedin.com/in/aniq-danish-637ba3456";
+    let savedLinkedIn = DEFAULT_LINKEDIN;
+
+    try {
+      const stored = localStorage.getItem(STORAGE_KEY);
+      if (stored !== null) savedLinkedIn = stored;
+    } catch (_) {}
+
+    function normalizeSafeUrl(raw) {
+      const trimmed = raw.trim();
+      if (!trimmed) return "";
+      const withProtocol = /^https?:\/\//i.test(trimmed)
+        ? trimmed
+        : `https://${trimmed}`;
+      try {
+        const parsed = new URL(withProtocol);
+        if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+          return parsed.href;
+        }
+      } catch (_) {}
+      return "";
+    }
+
+    function syncEvidenceLinkedIn() {
+      evidenceLinkedInLinks.forEach((link) => {
+        if (savedLinkedIn) {
+          link.href = savedLinkedIn;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+        } else {
+          link.href = "#linkedin";
+          link.removeAttribute("target");
+        }
+      });
+    }
+
+    function applyLinkedInUrl(url) {
+      if (url) {
+        savedLinkedIn = url;
+        const shortLabel = url.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "");
+        linkedinStatus.textContent = shortLabel;
+        linkedinBtn.href = url;
+        linkedinBtn.target = "_blank";
+        linkedinBtn.rel = "noopener noreferrer";
+      } else {
+        savedLinkedIn = "";
+        linkedinStatus.textContent = "LinkedIn not linked yet";
+        linkedinBtn.href = "#linkedin";
+        linkedinBtn.removeAttribute("target");
+      }
+      syncEvidenceLinkedIn();
+    }
+
+    function promptLinkedIn() {
+      const input = prompt(
+        "Enter your LinkedIn URL (e.g., https://linkedin.com/in/your-name):",
+        savedLinkedIn
+      );
+      if (input === null) return;
+      const valid = normalizeSafeUrl(input);
+      if (input.trim() && !valid) {
+        alert("Please enter a valid http:// or https:// link.");
+        return;
+      }
+      applyLinkedInUrl(valid);
+      try {
+        localStorage.setItem(STORAGE_KEY, valid);
+      } catch (_) {}
+    }
+
+    linkedinBtn.addEventListener("click", (event) => {
+      if (!savedLinkedIn) {
+        event.preventDefault();
+        promptLinkedIn();
+      }
+    });
+
+    evidenceLinkedInLinks.forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (!savedLinkedIn) {
+          event.preventDefault();
+          promptLinkedIn();
+        }
+      });
+    });
+
+    editLinkedInBtn.addEventListener("click", promptLinkedIn);
+    exportPdfBtn.addEventListener("click", () => window.print());
+
+    filterGallery("all");
+    applyLinkedInUrl(savedLinkedIn);
+    showChapter(0, false);
+  </script>
+</body>
+</html>
